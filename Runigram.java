@@ -184,7 +184,7 @@ public class Runigram {
 		Color[][] newTarget = scaled(target, source[0].length, source.length);
 		
 		for (int i = 0; i <= n; i++) {
-			double alpha = (n - i) / n;
+			double alpha = (n - i) / (double)n;
 			Color[][] temp = blend(source, newTarget, alpha);
             
 		    Runigram.display(temp);
