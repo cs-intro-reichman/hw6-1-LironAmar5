@@ -63,7 +63,7 @@ public class Runigram {
 	// we can apply the function and then use this function to print the resulting image.
 	private static void print(Color[][] image) {
 		for (int i = 0; i < image.length; i++) {
-			for (int j = 0; j < image[i].length; j++) {
+			for (int j = 0; j < image[0].length; j++) {
 				print(image[i][j]);
 				
 			}
@@ -77,7 +77,7 @@ public class Runigram {
 	public static Color[][] flippedHorizontally(Color[][] image) {
 		Color[][] temp = new Color[image.length][image[0].length];
 		for (int i = 0; i < image.length; i++) {
-			for (int j = 0; j < image[i].length; j++) {
+			for (int j = 0; j < image[0].length; j++) {
 				temp[i][j] = image[i][image[i].length - j - 1];
 			}
 		}
@@ -89,7 +89,7 @@ public class Runigram {
 	 */
 	public static Color[][] flippedVertically(Color[][] image){
 		Color[][] temp = new Color[image.length][image[0].length];
-		for (int i = 0; i < image[i].length; i++) {
+		for (int i = 0; i < image[0].length; i++) {
 			for (int j = 0; j < image.length; j++) {
 				temp[j][i] = image[image.length - j -1][i];
 			}
@@ -113,7 +113,7 @@ public class Runigram {
 	public static Color[][] grayScaled(Color[][] image) {
 		Color[][] temp = new Color[image.length][image[0].length];
 		for (int i = 0; i < image.length; i++) {
-			for (int j = 0; j < image[i].length; j++) {
+			for (int j = 0; j < image[0].length; j++) {
 				temp[i][j] = luminance(image[i][j]);
 			}
 		} 
