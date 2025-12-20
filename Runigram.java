@@ -151,10 +151,12 @@ public class Runigram {
 	 * values in the two input color.
 	 */
 	public static Color blend(Color c1, Color c2, double alpha) {
-		int r1 = (int)Math.round(alpha * c1.getRed() + (1 - alpha) * c2.getRed());
-		int g1 = (int)Math.round(alpha * c1.getGreen() + (1 - alpha) * c2.getGreen());
-		int b1 = (int)Math.round(alpha * c1.getBlue() + (1 - alpha) * c2.getBlue());
-		Color temp = new Color(r1, g1, b1);
+		double beta = 1.0 - alpha;
+
+    	int r = (int) (alpha * c1.getRed()   + beta * c2.getRed());
+    	int g = (int) (alpha * c1.getGreen() + beta * c2.getGreen());
+    	int b = (int) (alpha * c1.getBlue()  + beta * c2.getBlue());
+		Color temp = new Color(r, g, b);
 		return temp;
 	}
 	
